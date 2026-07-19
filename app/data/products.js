@@ -1,0 +1,22 @@
+export const PRODUCTS = [
+  { name: "Oversized Tees", spec: "220gsm / Ash", price: "$68", cat: "oversized best", image: "/images/image-14.jpg" },
+  { name: "Arc Graphic Tee", spec: "220gsm / Black", price: "$74", cat: "graphic best", image: "/images/image-15.jpg" },
+  { name: "Studio Crew Tee", spec: "200gsm / Bone", price: "$58", cat: "plain", image: "/images/image-16.jpg" },
+  { name: "Field Hoodie", spec: "420gsm Fleece / Graphite", price: "$142", cat: "oversized best", image: "/images/heavy-hoodie.jpg" },
+  { name: "Trace Graphic Hoodie", spec: "420gsm Fleece / Black", price: "$156", cat: "graphic", image: "/images/heavy-hoodie.jpg" },
+  { name: "Everyday Crew Tee", spec: "200gsm / White", price: "$52", cat: "plain best", image: "/images/image-19.jpg" },
+  { name: "Wide Sleeve Tee", spec: "220gsm / Stone", price: "$70", cat: "oversized", image: "/images/image-20.jpg" },
+  { name: "Reissue Graphic Tee", spec: "220gsm / Ash", price: "$74", cat: "graphic", image: "/images/image-21.jpg" },
+  { name: "Utility Overshirt Jacket", spec: "12oz Canvas / Black", price: "$188", cat: "oversized best", image: "/images/image-22.jpg" },
+  { name: "Plain Pocket Tee", spec: "200gsm / Bone", price: "$54", cat: "plain", image: "/images/image-23.jpg" },
+  { name: "Boxy Crop Hoodie", spec: "420gsm Fleece / Stone", price: "$148", cat: "oversized", image: "/images/heavy-hoodie.jpg" },
+  { name: "Archive Graphic Tee", spec: "220gsm / Black", price: "$76", cat: "graphic best", image: "/images/image-25.jpg" },
+  { name: "Minimal Logo Tee", spec: "200gsm / Black", price: "$56", cat: "plain", image: "/images/image-26.jpg" },
+  { name: "Typo Back Tee", spec: "200gsm / White", price: "$60", cat: "graphic", image: "/images/image-27.jpg" },
+  { name: "Washed Heavy Tee", spec: "240gsm / Vintage Black", price: "$64", cat: "oversized", image: "/images/image-28.jpg" },
+  { name: "Signature Tee", spec: "220gsm / Black", price: "$62", cat: "graphic", image: "/images/image-29.jpg" },
+  { name: "Long Sleeve Tee", spec: "220gsm / Bone", price: "$66", cat: "plain", image: "/images/image-30.jpg" },
+  { name: "Heavy Tank Top", spec: "220gsm / Black", price: "$48", cat: "plain", image: "/images/image-31.jpg" },
+  { name: "Drop Shoulder Tee", spec: "220gsm / Black", price: "$60", cat: "oversized", image: "/images/image-32.jpg" },
+  { name: "Back Print Tee", spec: "220gsm / White", price: "$68", cat: "graphic", image: "/images/image-33.jpg" }
+];
